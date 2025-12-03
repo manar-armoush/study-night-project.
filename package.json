@@ -1,0 +1,29 @@
+{
+  "name": "starter",
+  "version": "1.0.0",
+  "description": "Starter project for Udacity.",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "mocha",
+    "gulp": "gulp",
+    "gulp:parcel": "gulp parcel",
+    "gulp:test": "gulp test",
+    "gulp:cypress": "gulp cypress"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "chai": "^6.2.1",
+    "cypress": "^15.7.0",
+    "eslint": "^9.9.0",
+    "gulp": "^5.0.1",
+    "gulp-cli": "^3.1.0",
+    "gulp-shell": "^0.8.0",
+    "mocha": "^11.7.5",
+    "parcel": "^2.16.1",
+    "prettier": "^3.7.3"
+  }
+}
